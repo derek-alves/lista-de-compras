@@ -17,6 +17,9 @@ export default defineConfig(
         ...globals.jest,
       },
       sourceType: 'module',
+      parserOptions: {
+        tsconfigRootDir: import.meta.dirname,
+      },
     },
     rules: {
       '@typescript-eslint/no-unused-vars': [
