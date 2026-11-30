@@ -27,7 +27,9 @@ async function bootstrap() {
   // Swagger Documentation Setup
   const config = new DocumentBuilder()
     .setTitle('Feira & Cia API')
-    .setDescription('API REST do sistema de listas de compras e gestão de feira')
+    .setDescription(
+      'API REST do sistema de listas de compras e gestão de feira',
+    )
     .setVersion('1.0')
     .addBearerAuth()
     .build();
@@ -38,6 +40,8 @@ async function bootstrap() {
   const port = process.env.PORT ?? 3000;
   await app.listen(port);
   console.log(`🚀 API Feira & Cia rodando em: http://localhost:${port}/api`);
-  console.log(`📚 Swagger Docs disponível em: http://localhost:${port}/api/docs`);
+  console.log(
+    `📚 Swagger Docs disponível em: http://localhost:${port}/api/docs`,
+  );
 }
 bootstrap();
