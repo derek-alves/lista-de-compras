@@ -23,5 +23,7 @@
     "prisma:generate": "npm run prisma:generate --workspace=apps/api",
     "prisma:studio": "npx prisma studio --schema=apps/api/prisma/schema.prisma"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "prettier": "3.10.1"
+  }
 }
