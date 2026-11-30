@@ -21,7 +21,8 @@
     "test:api": "npm run test --workspace=apps/api",
     "test": "npm run test:api",
     "prisma:generate": "npm run prisma:generate --workspace=apps/api",
-    "prisma:studio": "npx prisma studio --schema=apps/api/prisma/schema.prisma"
+    "prisma:studio": "npx prisma studio --schema=apps/api/prisma/schema.prisma",
+    "lint": "eslint ."
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
