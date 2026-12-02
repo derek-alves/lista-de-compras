@@ -1,17 +1,20 @@
+export const TAB = {
+  LISTA: 'lista',
+  COMPRA: 'compra',
+  PAINEL: 'painel',
+} as const;
 
-// Topo da lista
-export type TabId = 'lista' | 'compra' | 'painel';
+export type TabId = (typeof TAB)[keyof typeof TAB];
 
-// Recebimento de componente
 interface TabsNavProps {
-  activeTab: TabId;                     // aba aberto no momento
-  onTabChange: (tab: TabId) => void;    // função
+  activeTab: TabId;
+  onTabChange: (tab: TabId) => void;
 }
 
 const TABS: { id: TabId; label: string }[] = [
-  { id: 'lista', label: 'Lista' },
-  { id: 'compra', label: 'Compra' },
-  { id: 'painel', label: 'Painel' },
+  { id: TAB.LISTA, label: 'Lista' },
+  { id: TAB.COMPRA, label: 'Compra' },
+  { id: TAB.PAINEL, label: 'Painel' },
 ];
 
 export function TabsNav({ activeTab, onTabChange }: TabsNavProps) {
@@ -29,8 +32,8 @@ export function TabsNav({ activeTab, onTabChange }: TabsNavProps) {
             onClick={() => onTabChange(tab.id)}
             className={`flex-1 py-2.5 px-3 text-sm rounded-t-lg transition-colors duration-150 ${
               isActive
-                ? 'bg-[#fff9ef] text-[#2d4a22] font-bold'
-                : 'bg-black/15 text-[#fff9ef]/80 font-medium hover:bg-black/25 hover:text-[#fff9ef]'
+                ? 'bg-paper text-awning font-bold'
+                : 'bg-awning-light text-paper/80 font-medium hover:opacity-90 hover:text-paper'
             }`}
           >
             {tab.label}
