@@ -1,5 +1,5 @@
 export const buttonBaseStyles =
-  'inline-flex items-center justify-center px-5 py-2.5 rounded-lg font-sans font-bold cursor-pointer transition-all duration-150 active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed disabled:pointer-events-none';
+  'inline-flex items-center justify-center px-5 py-2.5 rounded-lg font-sans font-bold cursor-pointer transition-all duration-150 active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed';
 
 export const buttonVariants = {
   primary: 'bg-accent text-paper hover:brightness-110 shadow-sm',
