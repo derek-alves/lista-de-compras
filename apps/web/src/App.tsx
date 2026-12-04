@@ -2,8 +2,6 @@ import { useState } from 'react';
 import { AppContainer } from './components/ui/AppContainer';
 import { AppHeader } from './components/ui/AppHeader';
 import { TabsNav, TAB, type TabId } from './components/ui/TabsNav';
-import { CategoryHeader } from './components/ui/CategoryHeader';
-import { CATEGORIES_THEME } from './constants/theme';
 
 export function App() {
   const [activeTab, setActiveTab] = useState<TabId>(TAB.LISTA);
@@ -17,16 +15,7 @@ export function App() {
 
         <main className="flex-1 p-4">
           {activeTab === TAB.LISTA && (
-            <div className="space-y-2">
-              {Object.values(CATEGORIES_THEME).map((cat) => (
-                <CategoryHeader
-                  key={cat.name}
-                  name={cat.name}
-                  icon={cat.icon}
-                  colorVar={cat.colorVar}
-                />
-              ))}
-            </div>
+            <p className="text-ink-soft">Conteúdo da aba Lista</p>
           )}
           {activeTab === TAB.COMPRA && (
             <p className="text-ink-soft">Conteúdo da aba Compra</p>
