@@ -5,9 +5,9 @@ export const buttonVariants = {
   primary: 'bg-accent text-paper hover:brightness-110 shadow-sm',
   light: 'bg-paper text-accent hover:brightness-110 shadow-sm',
   clearLink:
-    'p-0 border-none bg-transparent text-paper underline-offset-4 underline hover:brightness-110',
+    'p-0 border-none bg-transparent text-paper underline-offset-4 underline hover:opacity-80',
   dangerOutline:
-    'bg-transparent border-2 border-accent text-accent hover:brightness-110 ',
+    'bg-transparent border-2 border-accent text-accent hover:opacity-80 ',
 };
 
 export type ButtonVariant = keyof typeof buttonVariants;
