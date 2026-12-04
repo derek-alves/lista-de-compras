@@ -2,7 +2,6 @@ import { useState } from 'react';
 import { AppContainer } from './components/ui/AppContainer';
 import { AppHeader } from './components/ui/AppHeader';
 import { TabsNav, TAB, type TabId } from './components/ui/TabsNav';
-
 export function App() {
   const [activeTab, setActiveTab] = useState<TabId>(TAB.LISTA);
 
