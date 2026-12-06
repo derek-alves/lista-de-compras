@@ -15,13 +15,13 @@ export function App() {
 
         <main className="flex-1 p-4">
           {activeTab === TAB.LISTA && (
-            <p className="text-stone-700">Conteúdo da aba Lista</p>
+            <p className="text-ink-soft">Conteúdo da aba Lista</p>
           )}
           {activeTab === TAB.COMPRA && (
-            <p className="text-stone-700">Conteúdo da aba Compra</p>
+            <p className="text-ink-soft">Conteúdo da aba Compra</p>
           )}
           {activeTab === TAB.PAINEL && (
-            <p className="text-stone-700">Conteúdo da aba Painel</p>
+            <p className="text-ink-soft">Conteúdo da aba Painel</p>
           )}
         </main>
       </AppContainer>
